@@ -38,7 +38,7 @@ You can set your Hyprland preferences in `~/.config/hypr/userprefs.conf`. These 
 
 ***
 
-**How Do I update my dotfiles to the latest?**
+**How do I update my dotfiles to the latest?**
 
 ```
 cd ~ && cd Hyprdots 
