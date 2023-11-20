@@ -91,11 +91,11 @@ You need to edit the .zshrc file in your home directory at `~/.zshrc`
 
 **How do I edit the sddm wallpaper or settings?**
 
-### Change Wallpaper 
+* Change Wallpaper 
 
 You need to manually run the script `~/.config/hypr/sddmwall.sh` on the wallpaper you want for the login screen, you can select the wallpaper from the themes and make sure it is the current swww wallpaper.
 
-### Change SDDM settings
+* Change SDDM settings
 
 (colors, background, date format, font) can be configured in `/usr/share/sddm/themes/corners/theme.conf`
 
@@ -153,8 +153,9 @@ Refer to the theming documentation here in the Wiki. [Waybar](https://github.com
 
 **How do I remove the blur on waybar?**
 
-You can remove the blur on waybar by removing `blurls = waybar` in the themes.conf directory by commenting the line at the end of each theme.conf file.
+You can remove the blur on waybar by removing `blurls = waybar` in the themes directory by commenting the line at the end of each theme.conf file.
 
+Themes Directory: `~/.config/hypr/themes/`
 
 ***
 
