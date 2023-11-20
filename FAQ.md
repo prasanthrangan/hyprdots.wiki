@@ -4,7 +4,7 @@
 
 # Questions 
 
-### Hyprdots related questions, Hyprland related questions should be referenced to [Hyprland Wiki](https://wiki.hyprland.org/)
+**Hyprdots related questions, Hyprland related questions should be referenced to [Hyprland Wiki]**(https://wiki.hyprland.org/)
 
 
 ***
