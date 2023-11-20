@@ -161,4 +161,7 @@ You can remove the blur on waybar by removing `blurls = waybar` in the themes.co
 
 **How do I launch the gamebar shown in the preview?**
 
-./gamelauncher.sh <n> # where n is style [1-4]
+You'll need steam game installed, and then run this:
+```
+~/.config/hypr/scripts/gamelauncher.sh <n> # where n is style [1-4]
+```
