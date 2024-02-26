@@ -1,6 +1,16 @@
-<div align = center><img src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_banner.png"><br><br>
+<br><div align = center><img src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_banner.png"></div><br><br>
 
-&ensp;[<kbd> <br> Install Guide <br> </kbd>](https://github.com/prasanthrangan/hyprdots/wiki/Installation)&ensp;
-&ensp;[<kbd> <br> Theming Guide <br> </kbd>](https://github.com/prasanthrangan/hyprdots/wiki/Theming)&ensp;
+# Features
 
-<br><br><br><br></div>
+### Wallbash *
+### Mode Switcher **
+### Wallpaper Switcher
+### Theme Switcher
+### Theme Patcher
+### Dynamic Configs
+- ##### Dynamic Application Launcher *
+- ##### Dynamic logout menu
+- ##### Dynamic waybar modes
+
+
+<div align = right><h6>* partially implemented<br>** to be implemented<h6/><div/>
