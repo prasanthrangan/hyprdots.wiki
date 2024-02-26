@@ -208,15 +208,24 @@ The theme switcher ( <kbd>super</kbd> + <kbd>shift</kbd> + <kbd>T</kbd> ) should
 
 Once you have the config files for all the [applications](#theming-applications) ready, you can either place them in a local directory or maintain it in a git repo.   
 
+<br>
+
 https://github.com/prasanthrangan/hyprdots-mod/assets/106020512/0c7f12a8-11f2-4a16-890e-44f07a860636
 
 <br>
 
 ### Local Structure
 
-Execute themepatcher as below to patch it,
+Create a local directory for example `$HOME/Patch` and structure it as below   
+
+<p align="center">
+<img align="center" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/ce450966-7f35-4489-a42b-f2f1f44a19da"/>
+</p><br>
+
+Execute themepatcher as below to patch it,   
 ```
-./themepatcher.sh "Synth-Wave" "/path/to/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
+cd ~/Hyprdots/Scripts # hyprdots clone directory
+./themepatcher.sh "Synth-Wave" "$HOME/Patch/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
 ```
 
 ### Git Structure
@@ -229,8 +238,9 @@ you can follow this [repo](https://github.com/prasanthrangan/hyprdots-mod) struc
 <img align="center" width="300" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/57f8d670-f508-4a9c-be19-86d5abdf82a2" />
 </p><br><br>
 
-Execute themepatcher as below to patch it,
+Execute themepatcher as below to patch it,   
 ```
+cd ~/Hyprdots/Scripts # hyprdots clone directory
 ./themepatcher.sh "Synth-Wave" "https://github.com/prasanthrangan/hyprdots-mod/tree/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
 ```
 
