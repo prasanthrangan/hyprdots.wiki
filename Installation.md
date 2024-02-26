@@ -36,7 +36,7 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 #### *<div align = right>// Section 1</div>*
 #### Pre-Install
 ```shell
-./install.sh -ir # this section only runs when install and restore options are passed
+./install.sh -ir # this section only runs when [i]nstall and [r]estore options are passed
 ```
 
 - detect grub
@@ -122,7 +122,7 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 #### *<div align = right>// Section 4</div>*
 #### Post-Install
 ```shell
-./install.sh -ir # this section only runs when install and restore options are passed
+./install.sh -ir # this section only runs when [i]nstall and [r]estore options are passed
 ```
 
 - patch/skip additional themes from [themepatcher](https://github.com/prasanthrangan/hyprdots/blob/main/Scripts/themepatcher.lst) list, based on user input
