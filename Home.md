@@ -9,8 +9,7 @@
 ### Theme Patcher
 ### Dynamic Configs
 - ##### Dynamic Application Launcher *
-- ##### Dynamic logout menu
 - ##### Dynamic waybar modes
-
+- ##### Dynamic logout menu
 
 <div align = right><sub>* partially implemented<br>** to be implemented<sub/><div/>
