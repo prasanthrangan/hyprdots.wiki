@@ -47,7 +47,7 @@ Now the install script can be executed in different modes,
 ## Process
 The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2</kbd>](#-Section-2)&ensp;[<kbd>3</kbd>](#-Section-3)&ensp;[<kbd>4</kbd>](#-Section-4)&ensp;[<kbd>5</kbd>](#-Section-5)&ensp;<br><br>
 
-#### *<div align = right>// Section 1</div>*
+### *<div align = right>// Section 1</div>*
 #### Pre-Install
 ```shell
 ./install.sh -ir # this section only runs when [i]nstall and [r]estore options are passed
@@ -72,7 +72,7 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 
 <br>
 
-#### *<div align = right>// Section 2</div>*
+### *<div align = right>// Section 2</div>*
 #### Install
 ```shell
 ./install.sh -i
@@ -107,7 +107,7 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 
 <br>
 
-#### *<div align = right>// Section 3</div>*
+### *<div align = right>// Section 3</div>*
 #### Restore
 ```shell
 ./install.sh -r
@@ -133,7 +133,7 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 
 <br>
 
-#### *<div align = right>// Section 4</div>*
+### *<div align = right>// Section 4</div>*
 #### Post-Install
 ```shell
 ./install.sh -ir # this section only runs when [i]nstall and [r]estore options are passed
@@ -153,7 +153,7 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 
 <br>
 
-#### *<div align = right>// Section 5</div>*
+### *<div align = right>// Section 5</div>*
 #### Service
 ```shell
 ./install.sh -s
