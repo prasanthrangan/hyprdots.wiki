@@ -12,4 +12,4 @@
 - ##### Dynamic waybar modes
 - ##### Dynamic logout menu
 
-<div align = right><sub>* partially implemented<br>** to be implemented<sub/><div/>
+<br><br><div align = right><sub>* partially implemented<br>** to be implemented<sub/><div/>
