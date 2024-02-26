@@ -236,7 +236,7 @@ you can follow this [repo](https://github.com/prasanthrangan/hyprdots-mod) struc
 <img align="center" width="300" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/6bed8330-14c5-4601-9763-3683ae551b2a" />
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;
 <img align="center" width="300" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/57f8d670-f508-4a9c-be19-86d5abdf82a2" />
-</p><br><br>
+</p><br>
 
 Execute themepatcher as below to patch it from git repo,   
 ```
