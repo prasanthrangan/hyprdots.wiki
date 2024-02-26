@@ -54,19 +54,18 @@ To create/add new theme (for ex. `Synth-Wave`), here are the files required to t
 
 ## Theming Applications
 
-<div align = center><h4 align="center"><br>
+<div align = center><br>
 
-&ensp;[<kbd> <br> gtk apps <br> <br> </kbd>](#gtk-apps)&ensp;
-&ensp;[<kbd> <br> qt apps <br> <br> </kbd>](#qt-apps)&ensp;
-&ensp;[<kbd> <br> flatpak <br> <br> </kbd>](#flatpaks)&ensp;
-&ensp;[<kbd> <br> hypr <br> <br> </kbd>](#hypr)&ensp;
-&ensp;[<kbd> <br> kitty <br> <br> </kbd>](#kitty)&ensp;
-&ensp;[<kbd> <br> rofi <br> <br> </kbd>](#rofi)&ensp;
-&ensp;[<kbd> <br> walls <br> <br> </kbd>](#wallpapers)&ensp;
-&ensp;[<kbd> <br> waybar <br> <br> </kbd>](#waybar)&ensp;
-&ensp;[<kbd> <br> wlogout <br> <br> </kbd>](#wlogout)&ensp;
-
-<br></h4></div>
+&ensp;[<kbd> <br> Gtk Apps <br> </kbd>](#gtk-apps)&ensp;
+&ensp;[<kbd> <br> Qt Apps <br> </kbd>](#qt-apps)&ensp;
+&ensp;[<kbd> <br> Flatpak <br> </kbd>](#flatpaks)&ensp;
+&ensp;[<kbd> <br> Hypr <br> </kbd>](#hypr)&ensp;
+&ensp;[<kbd> <br> Kitty <br> </kbd>](#kitty)&ensp;
+&ensp;[<kbd> <br> Rofi <br> </kbd>](#rofi)&ensp;
+&ensp;[<kbd> <br> Walls <br> </kbd>](#wallpapers)&ensp;
+&ensp;[<kbd> <br> Waybar <br> </kbd>](#waybar)&ensp;
+&ensp;[<kbd> <br> Wlogout <br> </kbd>](#wlogout)&ensp;
+<br><br><br></div>
 
 > [!TIP]
 > Please keep the color palette for your theme consistent across all the config files
