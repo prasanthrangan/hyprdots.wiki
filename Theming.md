@@ -222,7 +222,7 @@ Create a local directory for example `$HOME/Patch` and structure it as below
 <img align="center" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/ce450966-7f35-4489-a42b-f2f1f44a19da"/>
 </p><br>
 
-Execute themepatcher as below to patch it,   
+Execute themepatcher as below to patch it from local directory,   
 ```
 cd ~/Hyprdots/Scripts # hyprdots clone directory
 ./themepatcher.sh "Synth-Wave" "$HOME/Patch/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
@@ -238,7 +238,7 @@ you can follow this [repo](https://github.com/prasanthrangan/hyprdots-mod) struc
 <img align="center" width="300" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/57f8d670-f508-4a9c-be19-86d5abdf82a2" />
 </p><br><br>
 
-Execute themepatcher as below to patch it,   
+Execute themepatcher as below to patch it from git repo,   
 ```
 cd ~/Hyprdots/Scripts # hyprdots clone directory
 ./themepatcher.sh "Synth-Wave" "https://github.com/prasanthrangan/hyprdots-mod/tree/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
