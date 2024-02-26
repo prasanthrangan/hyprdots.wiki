@@ -1,228 +1,189 @@
-<p align="center">
+<p align="center"><br><br>
   <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_logo.png">
-</p>
+</p><br>
 
 
 ## Theme Structure
 
-To create/add new theme (for ex. `My-Fav-Theme`), here are the files configured to theme the base [applications](#theming-applications)
+To create/add new theme (for ex. `Synth-Wave`), here are the files required to theme the base [applications](#theming-applications)   
 
-> **Note**
->
-> The theme name `My-Fav-Theme` should be consistent for all config file name
+<br>
 
-```shell
-~/.config/
-    |
-    +--> hypr/themes/
-    |   |
-    |   +--> My-Fav-Theme.conf
-    |
-    +--> kitty/themes/
-    |   |
-    |   +--> My-Fav-Theme.conf
-    |
-    +--> Kvantum/My-Fav-Theme/
-    |   |
-    |   +--> My-Fav-Theme.kvconfig
-    |   +--> My-Fav-Theme.svg
-    |
-    +--> qt5ct/colors/
-    |   |
-    |   +--> My-Fav-Theme.conf
-    |
-    +--> rofi/themes/
-    |   |
-    |   +--> My-Fav-Theme.rasi
-    |
-    +--> swww/
-    |   |
-    |   +--> wall.ctl   # main control file
-    |   +--> My-Fav-Theme/*   # place wallpapers here
-    |
-    +--> waybar/themes/
-        |
-        +--> My-Fav-Theme.css
+> [!IMPORTANT]
+> The theme name `Synth-Wave` should be consistent for all config file name
+> 
+> ```shell
+> ~
+> |⟼ /.config/
+> |    |
+> |    |⟼ hypr/themes/
+> |    |       ⮡ Synth-Wave.conf
+> |    |
+> |    |⟼ kitty/themes/
+> |    |       ⮡ Synth-Wave.conf
+> |    |
+> |    |⟼ Kvantum/Synth-Wave/
+> |    |       ⮡ Synth-Wave.kvconfig
+> |    |       ⮡ Synth-Wave.svg
+> |    |
+> |    |⟼ qt5ct/colors/
+> |    |       ⮡ Synth-Wave.conf
+> |    |
+> |    |⟼ qt6ct/colors/
+> |    |       ⮡ Synth-Wave.conf
+> |    |
+> |    |⟼ rofi/themes/
+> |    |       ⮡ Synth-Wave.rasi
+> |    |
+> |    |⟼ swww/
+> |    |       ⮡ Synth-Wave/*               # place wallpapers here
+> |    |
+> |    |⟼ waybar/themes/
+> |            ⮡ Synth-Wave.css
+> | 
+> |⟼ /.icons/
+> |       ⮡ <icon-pack>/                    # for icons
+> |       ⮡ <cursor-pack>/                  # for cursors
+> | 
+> |⟼ /.themes/
+>         ⮡ Synth-Wave/                     # main theme for GTK apps
+> ```
 
-~/.icons/
-    |
-    +--> <your-Fav-icon-pack>/   # for icons
-    +--> <your-Fav-cursor-pack>/   # for cursors
-
-~/.themes/
-    |
-    +--> My-Fav-Theme/   # main theme for GTK apps
-```
+<br><br>
 
 
 ## Theming Applications
 
-These are the applications currently supported by the `themeswitch.sh` script
-- [gtk apps](#gtk-apps)
-- [qt apps](#qt-apps)
-- [hypr](#hypr)
-- [waybar](#waybar)
-- [kitty](#kitty)
-- [rofi](#rofi)
-- [flatpak](#flatpak)
-- [swww](#swww)
-- [wlogout](#wlogout)
+<div align = center><h4 align="center"><br>
 
+&ensp;[<kbd> <br> gtk apps <br> <br> </kbd>](#gtk-apps)&ensp;
+&ensp;[<kbd> <br> qt apps <br> <br> </kbd>](#qt-apps)&ensp;
+&ensp;[<kbd> <br> flatpak <br> <br> </kbd>](#flatpaks)&ensp;
+&ensp;[<kbd> <br> hypr <br> <br> </kbd>](#hypr)&ensp;
+&ensp;[<kbd> <br> kitty <br> <br> </kbd>](#kitty)&ensp;
+&ensp;[<kbd> <br> rofi <br> <br> </kbd>](#rofi)&ensp;
+&ensp;[<kbd> <br> walls <br> <br> </kbd>](#wallpapers)&ensp;
+&ensp;[<kbd> <br> waybar <br> <br> </kbd>](#waybar)&ensp;
+&ensp;[<kbd> <br> wlogout <br> <br> </kbd>](#wlogout)&ensp;
+
+<br></h4></div>
+
+> [!TIP]
+> Please keep the color palette for your theme consistent across all the config files
+
+<br>
 
 ### GTK apps
+```shell
+# target files
+~/.themes/Synth-Wave/
+```
 
-Download GTK3/4 themes and extract it to `~/.themes/My-Fav-Theme`.   
+Most applications like firefox follows GTK system theme.   
+Download GTK3/4 theme pack and extract it to `~/.themes/`.   
 Themes are available in https://www.gnome-look.org/browse?cat=135&ord=rating.   
 You can also make your own gtk theme if you have time!   
 
+<br>
 
 ### QT apps
+```shell
+# target files
+~/.config/Kvantum/Synth-Wave/Synth-Wave.kvconfig
+~/.config/Kvantum/Synth-Wave/Synth-Wave.svg
+~/.config/qt5ct/colors/Synth-Wave.conf
+~/.config/qt6ct/colors/Synth-Wave.conf
+```
 
-For QT5 apps, the plasma style is themed by `kvantum` and its color scheme is handled by `qt5ct`.   
-Copy the corresponding config file from any existing theme and modify the color codes in file `~/.config/Kvantum/My-Fav-Theme/My-Fav-Theme.kvconfig` and use vector tool like inkscape to alter color in `~/.config/Kvantum/My-Fav-Theme/My-Fav-Theme.svg`.   
-Alter the same color codes in `~/.config/qt5ct/colors/My-Fav-Theme.conf` as well.   
-Please keep all the colors consistent with the corresponding GTK theme.   
+Theming for QT applications are handled by kvantum, qt5ct and qt6ct   
+- for kvantum,   
+    - refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/Kvantum/Synth-Wave/Synth-Wave.kvconfig) file and modify the color codes as required   
+    - refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/Kvantum/Synth-Wave/Synth-Wave.svg) file and modify the color codes as required using a vector tool like inkscape   
+- for qt5 apps the colors and kvantum theme is applied by qt5ct,   
+    - refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/qt5ct/colors/Synth-Wave.conf) file and modify the color codes as required   
+- for qt6 apps the colors and kvantum theme is applied by qt6ct,   
+    - this is just a copy of qt5ct conf file   
 
+<br>
+
+### Flatpaks
+```shell
+# target files
+~/.themes/Synth-Wave/
+```
+
+Flatpaks GTK apps automatically follows the GTK3/4 system theme, so no configuration is required.   
+
+> [!NOTE]
+> Flatpak QT apps currently does not support theming
+
+<br>
 
 ### Hypr
-
-The global theme settings are configured in `~/.config/hypr/themes/My-Fav-Theme.conf`, this file sets the,
-- general hyprland settings like,
-    - gaps
-    - borders
-    - border colors
-    - window layout
-- cursor theme and size
-- gtk theme and icons
-- kavantum theme
-- fonts (gtk)
-
-
-### Waybar
-
-#### Waybar Style
-Copy the corresponding config file from any existing theme and modify the color codes in file `~/.config/waybar/themes/My-Fav-Theme.css`. Please keep all the colors consistent with the corresponding GTK and QT theme.   
-This style will be refreshed by `wbarstylegen.sh` script when you change the theme. It adapts to the border and font size set in `~/.config/hypr/themes/My-Fav-Theme.conf`   
-
-> **Note**
->
-> if the rounding value is 0 in hyprland theme, it will override the rounded corners set in waybar style
-
-#### Waybar Config
-the waybar config can also be dynamically changed/cycled by `wbarconfgen.sh` script.   
-
 ```shell
-❯ cd ~/.config/waybar
-❯ ./wbarconfgen.sh n   # to set next mode
-❯ ./wbarconfgen.sh p   # to set previous mode
+# target files
+~/.themes/Synth-Wave/
+~/.icons/<icon-pack-name>
+~/.icons/<cursor-pack-name>
+~/.config/hypr/themes/Synth-Wave.conf
 ```
 
-It reads the control file `~/.config/waybar/config.ctl` and generates corresponding `~/.config/waybar/config.jsonc`   
-So you can create your preferred config by adding entries to this file as,   
+Refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/hypr/themes/Synth-Wave.conf) file and set the following in `~/.config/hypr/themes/Synth-Wave.conf`   
+- set gtk theme as `exec = gsettings set org.gnome.desktop.interface icon-theme 'Synth-Wave'`   
+- set icons as `exec = gsettings set org.gnome.desktop.interface icon-theme '<icon-pack-name>'`   
+- set cursor as `exec = gsettings set org.gnome.desktop.interface cursor-theme '<cursor-pack-name>'`   
+- modify the window properties like gaps, border colors, shadows, rounding, blur etc.   
 
-```shell
-❯ cat ~/.config/waybar/config.ctl
-1|28|bottom|( cpu memory ) ( clock )|wlr/workspaces hyprland/window|( network bluetooth pulseaudio custom/updates ) ( tray ) ( custom/wallchange custom/mode custom/wbar custom/cliphist custom/power )
-0|0|top|( wlr/workspaces hyprland/window )|( clock )|( cpu memory ) ( network bluetooth pulseaudio custom/updates ) ( tray ) ( custom/wallchange custom/mode custom/wbar custom/cliphist custom/power )
-0||bottom|[ custom/power custom/cliphist custom/wbar custom/mode custom/wallchange ] [ wlr/workspaces ]|[ clock ]|[ network bluetooth pulseaudio ] [ tray ]
-```
-where `|` is the delimiter and column,
-1. is `0` or `1`, where `1` indicates the current mode in use
-2. is to set height of the bar (leave it empty `<blank>` to auto-scale for 3% of monitor res), the font size adapts to this height value.
-3. is postition of bar top/bottom
-4. is the left modules
-5. is the center modules
-6. is the right modules
-
-Here in col 4, 5 and 6 use `(` and `)` to group modules as a pill or `{` and `}` to group it as a rounded box or `[` and `]` to group it as a box   
-
-> **Note**
->
-> Each module in col 4, 5 and 6 should be separated by space and corresponding module file `~/.config/waybar/modules/<module>.jsonc` should be created.   
-> If the module name has `/`, then only use the last field after `/` as file name, ex. `custom/mode` should have corresponding `~/.config/waybar/modules/mode.jsonc` file.   
-
+<br>
 
 ### Kitty
+```shell
+# target files
+~/.config/kitty/themes/Synth-Wave.conf
+```
 
-Copy the corresponding config file from any existing theme and modify the color codes in file `~/.config/kitty/themes/My-Fav-Theme.conf`   
-Please keep all the colors consistent with the corresponding GTK and QT theme.   
+refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/kitty/themes/Synth-Wave.conf) file and modify the color codes as required   
 
+<br>
 
 ### Rofi
-
-Copy the corresponding config file from any existing theme and modify the color codes in file `~/.config/rofi/themes/My-Fav-Theme.rasi`   
-Please keep all the colors consistent with the corresponding GTK and QT theme.   
-
-
-### Flatpak
-
-Flatpaks automatically picks the gtk theme set in `~/.config/hypr/themes/My-Fav-Theme.conf`, so no configuration is required.   
-Also please note, Flatpak QT apps currently does not support theming.   
-
-
-### Swww
-
-Place all the wallpapers (should be valid image files or animated gif files) matching the theme in a folder for example `~/.config/swww/My-Fav-Theme/*`.   
-Then add any one of the wallpaper filename (with path) in the `|` delimited control file `~/.config/swww/wall.ctl` as shown here,   
-
 ```shell
-❯ cat ~/.config/swww/wall.ctl
-1|Catppuccin-Mocha|~/.config/swww/Catppuccin-Mocha/forest_dark_winter.jpg
-0|Catppuccin-Latte|~/.config/swww/Catppuccin-Latte/jormungandr.jpg
-0|Decay-Green|~/.config/swww/Decay-Green/moments_before_desk.png
-0|My-Fav-Theme|<image file with full path>
+# target files
+~/.config/kitty/themes/Synth-Wave.conf
 ```
-where column,
-1. is `0` or `1`, where `1` indicates the current theme in use
-2. is the theme name `My-Fav-Theme`
-3. is the Dir/Wallpaper to be used for `My-Fav-Theme`
 
-The `swwwallpaper.sh` script is used to cycle through all the wallpapers in the directory, it also automatically updates (column 3) this control file with the current wallpaper used.   
-This will also generate thimbnails in `~/.config/swww/.cache` directory, so if you add new wallpapers just execute the `swwwallpaper.sh` script to loop through the new wallpapers to build the thumbnail cache.   
+refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/rofi/themes/Synth-Wave.rasi) file and modify the color codes as required   
 
+<br>
+
+### Wallpapers
 ```shell
-❯ cd ~/.config/hypr/scripts
-❯ ./swwwallpaper.sh -n   # to set next wallpaper
-❯ ./swwwallpaper.sh -p   # to set previous wallpaper
+# target files
+~/.config/swww/Synth-Wave/
 ```
-> **Note**
->
-> Please add this theme/wallpaper entry in `wall.ctl` file only after all [these](#theme-structure) theme files are configured.
 
-The `swwwallselect.sh` script is used to cycle through all the wallpapers in the directory set for the current theme.   
+Place all wallpapers that fits the theme in `~/.config/swww/Synth-Wave/*` directory   
+Currently `*.gif`, `*.jpg`, `*.jpeg`, `*.png` image formats are supported   
 
+<br>
+
+### Waybar
 ```shell
-❯ cd ~/.config/hypr/scripts
-❯ ./swwwallselect.sh   # launch wallpaper select menu
+# target files
+~/.config/waybar/themes/Synth-Wave.css
 ```
+
+refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/waybar/themes/Synth-Wave.css) file and modify the color codes as required   
+
+<br>
 
 ### Wlogout
-
-To add you own logout style create corresding `~/.config/wlogout/layout_<n>` and `~/.config/wlogout/style_<n>` file, use existing `layout_1` and `style_1` as a reference.   
-Its is launched by `~/.config/hypr/scripts/logoutlaunch.sh <n>` script, where `<n>` is your style number.   
-Here the colors and border-radius is auto detected from current hypr theme.   
-
-
-## Theme Switch
-
-All themes configured in your system is controlled using `themeswitch.sh` script.   
-It loops through all the themes (column 2) listed in the control file `~/.config/swww/wall.ctl` and applies it to the supported apps.   
-
 ```shell
-❯ cd ~/.config/hypr/scripts
-❯ ./themeswitch.sh -n   # to set next theme
-❯ ./themeswitch.sh -p   # to set previous theme
-❯ ./themeswitch.sh -s My-Fav-Theme   # to set My-Fav-Theme
+# target files
+~/.config/waybar/themes/Synth-Wave.css
 ```
 
+For wlogout, it imports the same colors from waybar   
 
-## Theme Select
-
-The `themeselect.sh` script can be used to launch a rofi menu for selecting and applying a theme from the list of available themes.   
-This list source themes from `~/.config/swww/wall.ctl` and triggers `themeswitch.sh` script to apply it.   
-
-```shell
-❯ cd ~/.config/hypr/scripts
-❯ ./themeselect.sh   # launch theme select menu
-```
+<br>
 
