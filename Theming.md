@@ -187,3 +187,52 @@ For wlogout, it imports the same colors from waybar
 
 <br>
 
+
+## Activating Theme
+Once you have the config files in place for all the [applications](#theming-applications), add an entry to [theme](https://github.com/prasanthrangan/hyprdots/blob/main/Configs/.config/hypr/theme.ctl) control file as below,   
+```
+0|Synth-Wave|robbowen.synthwave-vscode~SynthWave '84|~/.config/swww/Synth-Wave/beach.jpg
+```
+here the `theme.ctl` file is a `|` delimited file where column   
+- `1` indicates current theme in use   
+- `2` is the theme name   
+- `3` is vscode extension name and theme in `<extension name>~<theme name>` format   
+- `4` is the `/path/to/theme/wallpaper`   
+
+The theme switcher ( <kbd>super</kbd> + <kbd>shift</kbd> + <kbd>T</kbd> ) should now show your new theme in the menu, just select it to apply!
+
+<br><br>
+
+
+## Theme Patcher
+
+Once you have the config files for all the [applications](#theming-applications) ready, you can either place them in a local directory or maintain it in a git repo.   
+
+https://github.com/prasanthrangan/hyprdots-mod/assets/106020512/0c7f12a8-11f2-4a16-890e-44f07a860636
+
+<br>
+
+### Local Structure
+
+Execute themepatcher as below to patch it,
+```
+./themepatcher.sh "Synth-Wave" "/path/to/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
+```
+
+### Git Structure
+
+you can follow this [repo](https://github.com/prasanthrangan/hyprdots-mod) structure or fork it
+
+<p align="center">
+<img align="center" width="300" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/6bed8330-14c5-4601-9763-3683ae551b2a" />
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;
+<img align="center" width="300" src="https://github.com/prasanthrangan/hyprdots/assets/106020512/57f8d670-f508-4a9c-be19-86d5abdf82a2" />
+</p><br><br>
+
+Execute themepatcher as below to patch it,
+```
+./themepatcher.sh "Synth-Wave" "https://github.com/prasanthrangan/hyprdots-mod/tree/Synth-Wave" "robbowen.synthwave-vscode~SynthWave '84"
+```
+
+
+
