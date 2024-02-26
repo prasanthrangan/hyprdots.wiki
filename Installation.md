@@ -79,7 +79,11 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 ./install.sh -i
 ```
 
-- prepare a temp list of packages from main package list `custom_hypr.lst`
+- prepare a temp list of packages from main package list [custom_hypr.lst](https://github.com/prasanthrangan/hyprdots/blob/main/Scripts/custom_hypr.lst)
+- here `custom_hypr.lst` is a `|` delimited control file where column,
+  - <kbd>1</kbd> is the package name
+  - <kbd>2</kbd> is space separated package list to check cyclic dependency
+
 - if the user pass additional list (for ex. `custom_apps.lst`), then add it to the temp list
 
 - install shell based on user input,
