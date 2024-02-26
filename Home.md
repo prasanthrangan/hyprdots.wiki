@@ -13,4 +13,4 @@
 - ##### Dynamic waybar modes
 
 
-<div align = right><h6>* partially implemented<br>** to be implemented<h6/><div/>
+<div align = right><sub>* partially implemented<br>** to be implemented<sub/><div/>
