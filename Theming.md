@@ -193,10 +193,10 @@ Once you have the config files in place for all the [applications](#theming-appl
 0|Synth-Wave|robbowen.synthwave-vscode~SynthWave '84|~/.config/swww/Synth-Wave/beach.jpg
 ```
 here the `theme.ctl` file is a `|` delimited file where column   
-- `1` indicates current theme in use   
-- `2` is the theme name   
-- `3` is vscode extension name and theme in `<extension name>~<theme name>` format   
-- `4` is the `/path/to/theme/wallpaper`   
+- <kbd>1</kbd> indicates current theme in use   
+- <kbd>2</kbd> is the theme name   
+- <kbd>3</kbd> is vscode extension name and theme in `<extension name>~<theme name>` format   
+- <kbd>4</kbd> is the `/path/to/theme/wallpaper`   
 
 The theme switcher ( <kbd>super</kbd> + <kbd>shift</kbd> + <kbd>T</kbd> ) should now show your new theme in the menu, just select it to apply!
 
