@@ -1,4 +1,4 @@
-# Known Issues
+# Issues
 
 - [ ] Few scaling issues with rofi configs, as they are created based on my ultrawide (21:9) display.
 - [ ] Random lockscreen crash, refer https://github.com/swaywm/sway/issues/7046
