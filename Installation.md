@@ -5,7 +5,21 @@
 
 ## Execution
 
-The install script can be executed in different modes,
+First clone the repo and change the directory to the script path
+```
+pacman -Sy git
+git clone --depth 1 https://github.com/prasanthrangan/hyprdots ~/Hyprdots
+cd ~/Hyprdots/Scripts
+```
+
+Then make sure the user has write and execute permission to the clone directory
+
+> [!Caution]
+> Do not execute the script with sudo or as root user
+
+<br>
+
+Now the install script can be executed in different modes,
 
 - for default full hyprland installation with all configs
 ```shell
