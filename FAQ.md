@@ -1,10 +1,11 @@
-<p align="center">
+<p align="center"><br><br>
   <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_logo.png">
-</p>
+</p><br>
+
 
 # Questions 
 
-**Hyprdots related questions, Hyprland related questions should be referenced to [Hyprland Wiki]**(https://wiki.hyprland.org/)
+**Hyprdots related questions, Hyprland related questions should be referenced to [Hyprland Wiki](https://wiki.hyprland.org/)**
 
 
 ***
