@@ -20,7 +20,7 @@ Wallbash is simple, fast and easy to configure bash script that allows you to ex
 
 #### Input
 
-Wallbash just requires `/path/to/image` as an input,
+Wallbash just requires an image file as input,
 ```shell
 # example
 # ./swwwallbash.sh ~/.config/swww/Catppuccin-Mocha/rain_world1.png
