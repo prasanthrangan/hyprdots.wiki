@@ -9,6 +9,8 @@ Wallbash is simple, fast and easy to configure bash script that allows you to ex
 
 <br>
 
+https://github.com/prasanthrangan/hyprdots/assets/106020512/c995699a-299c-4a8e-99d4-71aa3d68eb93
+
 > [!NOTE]
 > wallbash has dependency on :
 > ```shell
@@ -165,3 +167,5 @@ For example, you can integrate your script with `${EnableWallDcol}` global varia
 > For consistency, please use the common script path `~/.config/hypr/scripts/` for your wallbash scripts, also prefix `wallbash` to the script name, ex. `~/.config/hypr/scripts/wallbashkitty.sh`
 
 Please refer the existing `wallbash*` scripts from [here](https://github.com/prasanthrangan/hyprdots/tree/main/Configs/.config/hypr/scripts) for more ideas.
+
+<br>
