@@ -3,9 +3,9 @@
 </p><br>
 
 
-# Wallbash
+## Wallbash
 
-Wallbash is simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from current wallpaper to any application powered by Magick!
+Wallbash is simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by Magick!
 
 <br>
 
@@ -18,7 +18,7 @@ Wallbash is simple, fast and easy to configure bash script that allows you to ex
 
 <br>
 
-### Input
+#### Input
 
 Wallbash just requires `/path/to/image` as an input,
 ```shell
@@ -30,7 +30,7 @@ currently supporeted image file formats are : `.gif` `.jpg` `.jpeg` `.png`
 
 <br>
 
-### Output
+#### Output
 
 Output for wallbash is a cached `.dcol` file with the primary wallpaper colors in `#rrggbb` format.
 ```shell
@@ -67,7 +67,7 @@ dcol_2xa4="805531"
 
 ## Color Variables
 
-Wallbash extracts <kbd>1</kbd> primary/dominant colors from the input image, <kbd>3</kbd> text colors and <kbd>4</kbd> accent colors for each primary color.
+Wallbash extracts <kbd>3</kbd> primary/dominant colors from the input image, <kbd>3</kbd> text colors and <kbd>4</kbd> accent colors for each primary color.
 
 > [!TIP]
 > Primary colors <kbd>1</kbd> to <kbd>3</kbd> are sorted from dark to light   
