@@ -23,8 +23,8 @@ Wallbash is simple, fast and easy to configure bash script that allows you to ex
 Wallbash just requires `/path/to/image` as an input,
 ```shell
 # example
-# ./swwwallpaper.sh ~/.config/swww/Catppuccin-Mocha/rain_world1.png.dcol
-./swwwallpaper.sh /path/to/image
+# ./swwwallbash.sh ~/.config/swww/Catppuccin-Mocha/rain_world1.png
+./swwwallbash.sh /path/to/image
 ```
 currently supporeted image file formats are : `.gif` `.jpg` `.jpeg` `.png`
 
