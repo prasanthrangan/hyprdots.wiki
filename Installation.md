@@ -147,6 +147,7 @@ Now the install script can be executed in different modes,
     <tr><td>hyprdots-ctl</td><td>cli tool to manage hyprdots</td></tr>
 </table></td></tr></table>
 
+<br><br>
 
 ## Process
 
