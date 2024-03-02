@@ -8,10 +8,10 @@
 ### Theme Switcher
 ### Theme Patcher
 ### Dynamic Configs
-- ##### Dynamic Application Launcher *
-- ##### Dynamic waybar modes
-- ##### Dynamic logout menu
+- Dynamic Application Launcher *
+- Dynamic waybar modes
+- Dynamic logout menu
 ### Hyprdots-Ctl
-- ##### Cli tool to manage hyprdots by [kRHYME7](https://github.com/kRHYME7/Hyprdots-ctl)
+- Cli tool to manage hyprdots by [kRHYME7](https://github.com/kRHYME7/Hyprdots-ctl)
 
 <br><br><div align = right><sub>* partially implemented<br>** to be implemented<sub/><div/>
