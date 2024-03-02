@@ -5,7 +5,7 @@
 
 ## Wallbash
 
-Wallbash is simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by Magick!
+Wallbash is a simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by Magick!
 
 <br>
 
@@ -40,7 +40,7 @@ Output for wallbash is a cached `.dcol` file with the primary wallpaper colors i
 # cat $HOME/.cache/hyprdots/Catppuccin-Mocha/rain_world1.png.dcol
 cat $HOME/.cache/hyprdots/${theme}/${image}.dcol
 ```
-where,
+Where,
 - `${theme}` is the current system theme
 - `${image}` is the image file name passed as a parameter
 
@@ -142,7 +142,7 @@ background         #181D3A
 ### *<div align = right>// Section 2</div>*
 #### Create Template
 
-Follow the application config file and create a template as `~/.config/hypr/wallbash/<template_name>.dcol`. In this template.dcol replace the hardcoded color codes with [wallbash color variables](#color-variables) as you see fit.
+Follow the application config file and create a template as `~/.config/hypr/wallbash/<template_name>.dcol`. In this template.dcol replace the hard-coded color codes with [wallbash color variables](#color-variables) as you see fit.
 
 > [!TIP]
 > wallbash only reads files with `.dcol` extension from `~/.config/hypr/wallbash/` path, so you can disable wallbash for a specific application by renaming its corresponding `.dcol` file.
@@ -171,7 +171,7 @@ For example, you can integrate your script with `${EnableWallDcol}` global varia
 > [!NOTE]
 > For consistency, please use the common script path `~/.config/hypr/scripts/` for your wallbash scripts, also prefix `wallbash` to the script name, ex. `~/.config/hypr/scripts/wallbashkitty.sh`
 
-Please refer the existing `wallbash*` scripts from [here](https://github.com/prasanthrangan/hyprdots/tree/main/Configs/.config/hypr/scripts) for more ideas.
+Please refer to the existing `wallbash*` scripts from [here](https://github.com/prasanthrangan/hyprdots/tree/main/Configs/.config/hypr/scripts) for more ideas.
 
 <br>
 
