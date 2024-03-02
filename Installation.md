@@ -261,6 +261,8 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
   - detect shell installed, `zsh` or `fish`
   - for zsh, install plugins based on [restore_zsh](https://github.com/prasanthrangan/hyprdots/blob/main/Scripts/restore_zsh.lst) list
 
+- enable flatpak and install apps from [custom_flat](https://github.com/prasanthrangan/hyprdots/blob/main/Scripts/.extra/custom_flat.lst) list
+
 <br>
 
 ### *<div align = right>// Section 5</div>*
