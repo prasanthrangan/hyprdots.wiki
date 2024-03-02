@@ -25,8 +25,8 @@ https://github.com/prasanthrangan/hyprdots/assets/106020512/c995699a-299c-4a8e-9
 Wallbash just requires an image file as input,
 ```shell
 # example
-# ./swwwallbash.sh ~/.config/swww/Catppuccin-Mocha/rain_world1.png
-./swwwallbash.sh /path/to/image
+# ./swwwallbash.sh "~/.config/swww/Catppuccin-Mocha/rain_world1.png"
+./swwwallbash.sh "/path/to/image"
 ```
 currently supporeted image file formats are : `.gif` `.jpg` `.jpeg` `.png`
 
