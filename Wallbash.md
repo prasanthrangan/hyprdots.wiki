@@ -107,11 +107,11 @@ Here are the wallbash variables that can be used in your application config file
 
 ## Application Integration
 
-Integrate your favorite application to wallbash in just 3 steps.
+Integrate your favorite application to wallbash in just 3 steps : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2</kbd>](#-Section-2)&ensp;[<kbd>3</kbd>](#-Section-3)&ensp;
 
-<br>
 
-#### // Step 1 : Identify Config
+#### *<div align = right>// Section 1</div>*
+#### Identify Config
 
 Identify the config file that applies colors to the application.   
 For example consider kitty, its config file is `~/.config/kitty/kitty.conf`
@@ -136,7 +136,8 @@ background         #181D3A
 
 <br>
 
-#### // Step 2 : Create Template
+#### *<div align = right>// Section 2</div>*
+#### Create Template
 
 Follow the application config file and create a template as `~/.config/hypr/wallbash/<template_name>.dcol`. In this template.dcol replace the hardcoded color codes with [wallbash color variables](#color-variables) as you see fit.
 
@@ -158,7 +159,8 @@ background         #<wallbash_pry0>
 
 <br>
 
-#### // Step 3 : Advanced Scripts <sub>(optional)</sub>
+#### *<div align = right>// Section 3</div>*
+#### Advanced Scripts <sub>(optional)</sub>
 
 You can develop your own post deploy script if you want wallbash to execute any complex actions.   
 For example, you can integrate your script with `${EnableWallDcol}` global variable to toggle the wallbash colors on/off on the fly!
