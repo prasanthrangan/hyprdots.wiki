@@ -38,7 +38,7 @@ Output for wallbash is a cached `.dcol` file with the primary wallpaper colors i
 ```shell
 # example
 # cat $HOME/.cache/hyprdots/Catppuccin-Mocha/rain_world1.png.dcol
-$HOME/.cache/hyprdots/${theme}/${image}.dcol
+cat $HOME/.cache/hyprdots/${theme}/${image}.dcol
 ```
 where,
 - `${theme}` is the current system theme
