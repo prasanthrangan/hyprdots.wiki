@@ -3,7 +3,7 @@
 </p><br>
 
 
-# Questions 
+## Frequently Asked Questions 
 
 **Hyprdots related questions, Hyprland related questions should be referenced to [Hyprland Wiki](https://wiki.hyprland.org/)**
 
@@ -168,4 +168,27 @@ You'll need steam game installed, and then run this:
 ~/.config/hypr/scripts/gamelauncher.sh <n> # where n is style [1-4]
 ```
 
+
+<p align="center"><br><br>
+  <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_logo.png">
+</p><br>
+
+
+## Known Issues
+
+<br>
+
+Few scaling issues with rofi configs, as they are created based on my ultrawide (21:9) display.
+
+<br>
+
+Random lockscreen crash, refer https://github.com/swaywm/sway/issues/7046
+
+<br>
+
+Waybar launching rofi breaks mouse input (added `sleep 0.1` as workaround), refer https://github.com/Alexays/Waybar/issues/1850
+
+<br>
+
+Flatpak QT apps does not follow system theme
 
