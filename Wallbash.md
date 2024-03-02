@@ -36,6 +36,8 @@ currently supporeted image file formats are : `.gif` `.jpg` `.jpeg` `.png`
 
 Output for wallbash is a cached `.dcol` file with the primary wallpaper colors in `#rrggbb` format.
 ```shell
+# example
+# cat $HOME/.cache/hyprdots/Catppuccin-Mocha/rain_world1.png.dcol
 $HOME/.cache/hyprdots/${theme}/${image}.dcol
 ```
 where,
