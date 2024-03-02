@@ -163,7 +163,7 @@ background         #<wallbash_pry0>
 <br>
 
 ### *<div align = right>// Section 3</div>*
-#### Advanced Scripts <sub>(optional)</sub>
+#### Advanced Scripts <sup>(optional)</sup>
 
 You can develop your own post deploy script if you want wallbash to execute any complex actions.   
 For example, you can integrate your script with `${EnableWallDcol}` global variable to toggle the wallbash colors on/off on the fly!
