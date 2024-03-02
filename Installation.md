@@ -46,99 +46,106 @@ Now the install script can be executed in different modes,
 
 ## Packages
 
-<table><tr><td>
-<code>n</code><br><code>v</code><br><code>i</code><br><code>d</code><br><code>i</code><br><code>a</code></td><td><table>
+> [!Warning]
+> Removing packages from this list might break some dependencies
+
+<table><tr><td><code>n</code><br><code>v</code><br><code>i</code><br><code>d</code><br><code>i</code><br><code>a</code></td><td><table>
     <tr><td>linux-headers</td><td>for main kernel (script will auto detect from /usr/lib/modules/)</td></tr>
     <tr><td>linux-zen-headers</td><td>for zen kernel (script will auto detect from /usr/lib/modules/)</td></tr>
     <tr><td>linux-lts-headers</td><td>for lts kernel (script will auto detect from /usr/lib/modules/)</td></tr>
     <tr><td>nvidia-dkms</td><td>nvidia drivers (script will auto detect from lspci -k | grep -A 2 -E "(VGA|3D)")</td></tr>
-    <tr><td>nvidia-utils</td><td>nvidia utils (script will auto detect from lspci -k | grep -A 2 -E "(VGA|3D)")</td></tr></table>
-</td></tr></table>
+    <tr><td>nvidia-utils</td><td>nvidia utils (script will auto detect from lspci -k | grep -A 2 -E "(VGA|3D)")</td></tr>
+</table></td></tr></table>
 
-<table><tr><td>
-<code>u</code><br><code>t</code><br><code>i</code><br><code>l</code><br><code>s</code></td><td><table>
-    <tr><td>pipewire</td><td>audio and video server</td></tr>
-    <tr><td>pipewire-alsa</td><td>for audio</td></tr>
-    <tr><td>pipewire-audio</td><td>for audio</td></tr>
-    <tr><td>pipewire-jack</td><td>for audio</td></tr>
-    <tr><td>pipewire-pulse</td><td>for audio</td></tr>
-    <tr><td>gst-plugin-pipewire</td><td>for audio</td></tr>
-    <tr><td>wireplumber</td><td>audio and video server</td></tr>
+<table><tr><td><code>s</code><br><code>y</code><br><code>s</code><br><code>t</code><br><code>e</code><br><code>m</code></td><td><table>
+    <tr><td>pipewire</td><td>audio/video server</td></tr>
+    <tr><td>pipewire-alsa</td><td>pipewire alsa client</td></tr>
+    <tr><td>pipewire-audio</td><td>pipewire audio client</td></tr>
+    <tr><td>pipewire-jack</td><td>pipewire jack client</td></tr>
+    <tr><td>pipewire-pulse</td><td>pipewire pulseaudio client</td></tr>
+    <tr><td>gst-plugin-pipewire</td><td>pipewire gstreamer client</td></tr>
+    <tr><td>wireplumber</td><td>pipewire session manager</td></tr>
+    <tr><td>pavucontrol</td><td>pulseaudio volume control</td></tr>
+    <tr><td>pamixer</td><td>pulseaudio cli mixer</td></tr>
     <tr><td>networkmanager</td><td>network manager</td></tr>
-    <tr><td>network-manager-applet</td><td>nm tray</td></tr>
-    <tr><td>bluez</td><td>for bluetooth</td></tr>
-    <tr><td>bluez-utils</td><td>for bluetooth</td></tr>
-    <tr><td>blueman</td><td>bt tray</td></tr></table>
-</td></tr></table>
+    <tr><td>network-manager-applet</td><td>network manager system tray utility</td></tr>
+    <tr><td>bluez</td><td>bluetooth protocol stack</td></tr>
+    <tr><td>bluez-utils</td><td>bluetooth utility cli</td></tr>
+    <tr><td>blueman</td><td>bluetooth manager gui</td></tr>
+    <tr><td>brightnessctl</td><td>screen brightness control</td></tr>
+</table></td></tr></table>
 
-<table><tr><td>
-<code>l</code><br><code>o</code><br><code>g</code><br><code>i</code><br><code>n</code></td><td><table>
-    <tr><td>sddm-git</td><td>display manager for login</td></tr>
-    <tr><td>qt5-wayland</td><td>for QT wayland XDP</td></tr>
-    <tr><td>qt6-wayland</td><td>for QT wayland XDP</td></tr>
-    <tr><td>qt5-quickcontrols</td><td>for sddm theme</td></tr>
-    <tr><td>qt5-quickcontrols2</td><td>for sddm theme</td></tr>
-    <tr><td>qt5-graphicaleffects</td><td>for sddm theme</td></tr></table>
-</td></tr></table>
+<table><tr><td><code>l</code><br><code>o</code><br><code>g</code><br><code>i</code><br><code>n</code></td><td><table>
+    <tr><td>sddm</td><td>display manager for KDE plasma</td></tr>
+    <tr><td>qt5-quickcontrols</td><td>for sddm theme ui elements</td></tr>
+    <tr><td>qt5-quickcontrols2</td><td>for sddm theme ui elements</td></tr>
+    <tr><td>qt5-graphicaleffects</td><td>for sddm theme effects</td></tr>
+</table></td></tr></table>
 
-<table><tr><td>
-<code>h</code><br><code>y</code><br><code>p</code><br><code>r</code></td><td><table>
-    <tr><td>hyprland-git</td><td>main window manager (hyprland-nvidia-git if nvidia card is detected)</td></tr>
-    <tr><td>dunst</td><td>graphical notification daemon</td></tr>
-    <tr><td>rofi-lbonn-wayland-git</td><td>app launcher</td></tr>
-    <tr><td>waybar-hyprland-git</td><td>status bar</td></tr>
-    <tr><td>swww</td><td>wallpaper app</td></tr>
-    <tr><td>swaylock-effects-git</td><td>lockscreen</td></tr>
-    <tr><td>wlogout</td><td>logout screen</td></tr>
+<table><tr><td><code>h</code><br><code>y</code><br><code>p</code><br><code>r</code></td><td><table>
+    <tr><td>hyprland</td><td>wlroots-based wayland compositor</td></tr>
+    <tr><td>dunst</td><td>notification daemon</td></tr>
+    <tr><td>rofi-lbonn-wayland-git</td><td>application launcher</td></tr>
+    <tr><td>waybar</td><td>system bar</td></tr>
+    <tr><td>swww</td><td>wallpaper</td></tr>
+    <tr><td>swaylock-effects-git</td><td>lock screen</td></tr>
+    <tr><td>wlogout</td><td>logout menu</td></tr>
     <tr><td>grimblast-git</td><td>screenshot tool</td></tr>
-    <tr><td>slurp</td><td>selects region for screenshot/screenshare</td></tr>
+    <tr><td>hyprpicker-git</td><td>color picker</td></tr>
+    <tr><td>slurp</td><td>region select for screenshot/screenshare</td></tr>
     <tr><td>swappy</td><td>screenshot editor</td></tr>
-    <tr><td>cliphist</td><td>clipboard manager</td></tr></table>
-</td></tr></table>
+    <tr><td>cliphist</td><td>clipboard manager</td></tr>
+</table></td></tr></table>
 
 <table><tr><td>
 <code>d</code><br><code>e</code><br><code>p</code><br><code>e</code><br><code>n</code><br><code>d</code><br><code>e</code><br><code>n</code><br><code>c</code><br><code>y</code></td><td><table>
     <tr><td>polkit-kde-agent</td><td>authentication agent</td></tr>
-    <tr><td>xdg-desktop-portal-hyprland</td><td>XDG Desktop Portal</td></tr>
+    <tr><td>xdg-desktop-portal-hyprland</td><td>xdg desktop portal for hyprland</td></tr>
     <tr><td>pacman-contrib</td><td>for system update check</td></tr>
     <tr><td>python-pyamdgpuinfo</td><td>for amd gpu info</td></tr>
     <tr><td>parallel</td><td>for parallel processing</td></tr>
-    <tr><td>jq</td><td>to read json</td></tr>
+    <tr><td>jq</td><td>for json processing</td></tr>
     <tr><td>imagemagick</td><td>for image processing</td></tr>
     <tr><td>qt5-imageformats</td><td>for dolphin image thumbnails</td></tr>
     <tr><td>ffmpegthumbs</td><td>for dolphin video thumbnails</td></tr>
-    <tr><td>kde-cli-tools</td><td>for dolphin open with option</td></tr>
-    <tr><td>brightnessctl</td><td>brightness control for laptop</td></tr>
-    <tr><td>pavucontrol</td><td>audio settings gui</td></tr>
-    <tr><td>pamixer</td><td>for waybar audio</td></tr></table>
-</td></tr></table>
+    <tr><td>kde-cli-tools</td><td>for dolphin file type defaults</td></tr>
+</table></td></tr></table>
 
 <table><tr><td>
 <code>t</code><br><code>h</code><br><code>e</code><br><code>m</code><br><code>e</code></td><td><table>
-    <tr><td>nwg-look</td><td>theming GTK apps</td></tr>
-    <tr><td>kvantum</td><td>theming QT apps</td></tr>
-    <tr><td>qt5ct</td><td>theming QT5 apps</td></tr></table>
-</td></tr></table>
+    <tr><td>nwg-look</td><td>gtk configuration tool</td></tr>
+    <tr><td>qt5ct</td><td>qt5 configuration tool</td></tr>
+    <tr><td>qt6ct</td><td>qt6 configuration tool</td></tr>
+    <tr><td>kvantum</td><td>svg based qt theme engine</td></tr>
+    <tr><td>qt5-wayland</td><td>wayland support in qt5</td></tr>
+    <tr><td>qt6-wayland</td><td>wayland support in qt6</td></tr>    
+</table></td></tr></table>
 
 <table><tr><td>
 <code>a</code><br><code>p</code><br><code>p</code><br><code>s</code></td><td><table>
     <tr><td>firefox</td><td>browser</td></tr>
     <tr><td>kitty</td><td>terminal</td></tr>
-    <tr><td>neofetch</td><td>fetch tool</td></tr>
     <tr><td>dolphin</td><td>kde file manager</td></tr>
-    <tr><td>visual-studio-code-bin</td><td>gui code editor</td></tr>
-    <tr><td>vim</td><td>text editor</td></tr>
-    <tr><td>ark</td><td>kde file archiver</td></tr></table>
-</td></tr></table>
+    <tr><td>ark</td><td>kde file archiver</td></tr>
+    <tr><td>vim</td><td>terminal text editor</td></tr>
+    <tr><td>visual-studio-code-bin</td><td>IDE text editor</td></tr>
+</table></td></tr></table>
 
 <table><tr><td>
     <code>s</code><br><code>h</code><br><code>e</code><br><code>l</code><br><code>l</code></td><td><table>
-    <tr><td>zsh</td><td>main shell</td></tr>
-    <tr><td>eza</td><td>colorful file lister</td></tr>
-    <tr><td>oh-my-zsh-git</td><td>for zsh plugins</td></tr>
+    <tr><td>eza</td><td>file lister for zsh</td></tr>
+    <tr><td>oh-my-zsh-git</td><td>plugin manager for zsh</td></tr>
     <tr><td>zsh-theme-powerlevel10k-git</td><td>theme for zsh</td></tr>
-    <tr><td>pokemon-colorscripts-git</td><td>display pokemon sprites</td></tr></table>
-</td></tr></table><br><br>
+    <tr><td>lsd</td><td>file lister for fish</td></tr>
+    <tr><td>starship</td><td>customizable shell prompt</td></tr>
+    <tr><td>neofetch</td><td>fetch tool</td></tr>
+    <tr><td>pokemon-colorscripts-git</td><td>display pokemon sprites</td></tr>
+</table></td></tr></table>
+
+<table><tr><td>
+    <code></code></td><td><table>
+    <tr><td>hyprdots-ctl</td><td>cli tool to manage hyprdots</td></tr>
+</table></td></tr></table>
 
 
 ## Process
