@@ -182,8 +182,8 @@ Please refer to the existing `wallbash*` scripts from [here](https://github.com/
 
 Category | Application | Theme Color | Wall Color | Comment
 :-- | :-- | :-: | :-: | :--
-ide | code |  |   | themes applied by extensions
-notification | dunst |   |  | wallbash only
+ide | code |  |   | themes applied by extensions
+notification | dunst |   | 󰗠 | wallbash only
 gtk | gtk2 |  |   | theme only (pending wallbash integration)
 gtk | gtk3 |  |   | theme only (pending wallbash integration)
 gtk | gtk4 |  |   | theme only (pending wallbash integration)
