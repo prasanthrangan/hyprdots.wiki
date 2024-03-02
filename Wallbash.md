@@ -28,7 +28,7 @@ Wallbash just requires an image file as input,
 # ./swwwallbash.sh "~/.config/swww/Catppuccin-Mocha/rain_world1.png"
 ./swwwallbash.sh "/path/to/image"
 ```
-currently supporeted image file formats are : `.gif` `.jpg` `.jpeg` `.png`
+currently supported image file formats are : `.gif` `.jpg` `.jpeg` `.png`
 
 <br>
 
