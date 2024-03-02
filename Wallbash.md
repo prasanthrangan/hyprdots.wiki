@@ -169,3 +169,29 @@ For example, you can integrate your script with `${EnableWallDcol}` global varia
 Please refer the existing `wallbash*` scripts from [here](https://github.com/prasanthrangan/hyprdots/tree/main/Configs/.config/hypr/scripts) for more ideas.
 
 <br>
+
+## Current Status
+
+
+> [!Warning]
+> Using very dark or low contrast wallpaper might affect readability for some applications 
+
+Category | Application | Theme Color | Wall Color | Comment
+:-- | :-- | :-: | :-: | :--
+ide | code |  |   | themes applied by extensions
+notification | dunst |   |  | wallbash only
+gtk | gtk2 |  |   | theme only (pending wallbash integration)
+gtk | gtk3 |  |   | theme only (pending wallbash integration)
+gtk | gtk4 |  |   | theme only (pending wallbash integration)
+WM | hypr |  |  | full theme/wallbash support
+Terminal | kitty |  |  | full theme/wallbash support
+qt | kvantum |  |  | full theme/wallbash support
+qt | qt5ct |  |   | theme only (pending wallbash integration)
+qt | qt6ct |  |   | theme only (pending wallbash integration)
+launcher | rofi |  |  | full theme/wallbash support
+bar | waybar |  |  | full theme/wallbash support
+logout | wlogout |  |  | full theme/wallbash support
+others | cava |   |  | wallbash only
+others | spotify |   |  | wallbash only
+
+<br>
