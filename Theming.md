@@ -101,7 +101,7 @@ Theming for QT applications are handled by kvantum, qt5ct and qt6ct
 - for qt5 apps the colors and kvantum theme is applied by qt5ct,   
     - refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Configs/.config/qt5ct/colors/Synth-Wave.conf) file and modify the color codes as required   
 - for qt6 apps the colors and kvantum theme is applied by qt6ct,   
-    - this is just a copy of qt5ct conf file   
+    - just copy the qt5ct config file for your theme to qt6ct/colors    
 
 <br>
 
@@ -182,7 +182,7 @@ refer [this](https://github.com/prasanthrangan/hyprdots-mod/blob/Synth-Wave/Conf
 ~/.config/waybar/themes/Synth-Wave.css
 ```
 
-For wlogout, it imports the same colors from waybar   
+For wlogout, it imports the same colors from waybar, so no configuration is required   
 
 <br>
 
