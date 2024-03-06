@@ -10,7 +10,7 @@ Wallbash is a simple, fast and easy to configure bash script that allows you to 
 <br>
 
 
-https://github.com/prasanthrangan/hyprdots/assets/106020512/5c6376d4-1dc9-480d-8d54-25e4f325443e
+https://github.com/prasanthrangan/hyprdots/assets/106020512/c995699a-299c-4a8e-99d4-71aa3d68eb93
 
 
 > [!NOTE]
