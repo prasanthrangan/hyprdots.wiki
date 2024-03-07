@@ -5,7 +5,7 @@
 
 ## Wallbash
 
-Wallbash is a simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by Magick!
+Wallbash is a simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by [Magick](https://legacy.imagemagick.org/Usage/quantize/)!
 
 <br>
 
@@ -157,10 +157,10 @@ background         #181D3A
 ### *<div align = right>// Section 2</div>*
 #### Create Template
 
-Follow the application config file and create a template as `~/.config/hypr/wallbash/<template_name>.dcol`. In this template.dcol replace the hard-coded color codes with [wallbash color variables](#color-variables) as you see fit.
+Follow the application config file and create a template as `~/.config/hyprdots/wallbash/<template_name>.dcol`. In this template.dcol replace the hard-coded color codes with [wallbash color variables](#color-variables) as you see fit.
 
 > [!TIP]
-> wallbash only reads files with `.dcol` extension from `~/.config/hypr/wallbash/` path, so you can disable wallbash for a specific application by renaming its corresponding `.dcol` file.
+> wallbash only reads files with `.dcol` extension from `~/.config/hyprdots/wallbash/` path, so you can disable wallbash for a specific application by renaming its corresponding `.dcol` file.
 
 Then add a pipe `|` delimited header line (line 1) to template.dcol as,
 ```shell
@@ -169,7 +169,7 @@ Then add a pipe `|` delimited header line (line 1) to template.dcol as,
 This line informs wallbash to deploy the template.dcol file to the target path (column 1) with wallbash colors and then execute an optional post deployment command/script (column 2).   
 So for kitty, the template file will look like,
 ```shell
-❯ cat ~/.config/hypr/wallbash/kitty.dcol
+❯ cat ~/.config/hyprdots/wallbash/kitty.dcol
 $HOME/.config/kitty/themes/theme.conf|killall -SIGUSR1 kitty
 foreground         #<wallbash_txt0>
 background         #<wallbash_pry0>
@@ -184,16 +184,16 @@ You can develop your own post deploy script if you want wallbash to execute any 
 For example, you can integrate your script with `${EnableWallDcol}` global variable to toggle the wallbash colors on/off on the fly!
 
 > [!NOTE]
-> For consistency, please use the common script path `~/.config/hypr/scripts/` for your wallbash scripts, also prefix `wallbash` to the script name, ex. `~/.config/hypr/scripts/wallbashkitty.sh`
+> For consistency, please use the common script path `~/.config/hyprdots/scripts/` for your wallbash scripts, also prefix `wallbash` to the script name, ex. `~/.config/hyprdots/scripts/wallbashkitty.sh`
 
-Please refer to the existing `wallbash*` scripts from [here](https://github.com/prasanthrangan/hyprdots/tree/main/Configs/.config/hypr/scripts) for more ideas.
+Please refer to the existing `wallbash*` scripts from [here](https://github.com/prasanthrangan/hyprdots/tree/main/Configs/.config/hyprdots/scripts) for more ideas.
 
 <br>
 
 ## Current Status
 
 > [!Warning]
-> Using very dark or low contrast wallpaper might affect readability for some applications 
+> Using very dark or low contrast image might affect readability in some applications
 
 Category | Application | Theme Color | Wall Color | Comment
 :-- | :-- | :-: | :-: | :--
