@@ -5,7 +5,7 @@
 
 ## Wallbash
 
-Wallbash is a simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by [Magick](https://legacy.imagemagick.org/Usage/quantize/)!
+Wallbash is a simple, fast and easy to configure bash script that allows you to extract and apply/sync colors from an image to any application powered by [Magick](https://www.imagemagick.org/Usage/quantize/#extract)!
 
 <br>
 
