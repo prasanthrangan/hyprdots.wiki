@@ -10,7 +10,7 @@ Wallbash is a simple, fast and easy to configure bash script that allows you to 
 <br>
 
 
-https://github.com/prasanthrangan/hyprdots/assets/106020512/c995699a-299c-4a8e-99d4-71aa3d68eb93
+https://github.com/prasanthrangan/hyprdots/assets/106020512/2ce7a45c-ffba-46cf-879a-6652a4a32318
 
 
 > [!NOTE]
@@ -164,11 +164,11 @@ Here are the wallbash variables that can be used in your application config file
 
 ## Application Integration
 
-Integrate your favorite application to wallbash in just 3 steps : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2</kbd>](#-Section-2)&ensp;[<kbd>3</kbd>](#-Section-3)
+Integrate your favorite application to wallbash in just 3 steps : &ensp;[<kbd>1</kbd>](#-Step-1)&ensp;[<kbd>2</kbd>](#-Step-2)&ensp;[<kbd>3</kbd>](#-Step-3)
 
 <br>
 
-### *<div align = right>// Section 1</div>*
+### *<div align = right>// Step 1</div>*
 #### Identify Config
 
 Identify the config file that applies colors to the application.   
@@ -194,7 +194,7 @@ background         #181D3A
 
 <br>
 
-### *<div align = right>// Section 2</div>*
+### *<div align = right>// Step 2</div>*
 #### Create Template
 
 Follow the application config file and create a template as `~/.config/hyprdots/wallbash/<template_name>.dcol`. In this template.dcol replace the hard-coded color codes with [wallbash color variables](#color-variables) as you see fit.
@@ -217,7 +217,7 @@ background         #<wallbash_pry0>
 
 <br>
 
-### *<div align = right>// Section 3</div>*
+### *<div align = right>// Step 3</div>*
 #### Advanced Scripts <sup>(optional)</sup>
 
 You can develop your own post deploy script if you want wallbash to execute any complex actions.   
@@ -237,7 +237,7 @@ Please refer to the existing `wallbash*` scripts from [here](https://github.com/
 
 Category | Application | Theme Color | Wall Color | Comment
 :-- | :-- | :-: | :-: | :--
-ide | code | ✔ |   | themes applied by extensions
+ide | code | ✔ |   | themes by extensions (pending wallbash integration)
 notification | dunst |   | ✔ | wallbash only
 gtk | gtk2 | ✔ |   | theme only (pending wallbash integration)
 gtk | gtk3 | ✔ |   | theme only (pending wallbash integration)
@@ -245,12 +245,13 @@ gtk | gtk4 | ✔ |   | theme only (pending wallbash integration)
 WM | hypr | ✔ | ✔ | full theme/wallbash support
 Terminal | kitty | ✔ | ✔ | full theme/wallbash support
 qt | kvantum | ✔ | ✔ | full theme/wallbash support
-qt | qt5ct | ✔ |   | theme only (pending wallbash integration)
-qt | qt6ct | ✔ |   | theme only (pending wallbash integration)
+qt | qt5ct | ✔ | ✔ | full theme/wallbash support
+qt | qt6ct | ✔ | ✔ | full theme/wallbash support
 launcher | rofi | ✔ | ✔ | full theme/wallbash support
 bar | waybar | ✔ | ✔ | full theme/wallbash support
 logout | wlogout | ✔ | ✔ | full theme/wallbash support
-others | cava |   | ✔ | wallbash only
-others | spotify |   | ✔ | wallbash only
+extra | cava |   | ✔ | wallbash only
+extra | spotify |   | ✔ | wallbash only
+extra | discord | | | none (pending wallbash integration)
 
 <br>
