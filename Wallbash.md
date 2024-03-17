@@ -243,7 +243,7 @@ gtk | gtk2 | ✔ |   | theme only (pending wallbash integration)
 gtk | gtk3 | ✔ |   | theme only (pending wallbash integration)
 gtk | gtk4 | ✔ |   | theme only (pending wallbash integration)
 WM | hypr | ✔ | ✔ | full theme/wallbash support
-Terminal | kitty | ✔ | ✔ | full theme/wallbash support
+terminal | kitty | ✔ | ✔ | full theme/wallbash support
 qt | kvantum | ✔ | ✔ | full theme/wallbash support
 qt | qt5ct | ✔ | ✔ | full theme/wallbash support
 qt | qt6ct | ✔ | ✔ | full theme/wallbash support
@@ -252,6 +252,6 @@ bar | waybar | ✔ | ✔ | full theme/wallbash support
 logout | wlogout | ✔ | ✔ | full theme/wallbash support
 extra | cava |   | ✔ | wallbash only
 extra | spotify |   | ✔ | wallbash only
-extra | discord | | | none (pending wallbash integration)
+extra | discord | | ✔ | wallbash only
 
 <br>
