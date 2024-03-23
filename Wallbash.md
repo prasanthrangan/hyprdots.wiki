@@ -253,6 +253,6 @@ logout | wlogout | ✔ | ✔ | full theme/wallbash support
 extra | cava |   | ✔ | wallbash only
 extra | spotify |   | ✔ | wallbash only
 extra | discord | | ✔ | wallbash only
-extra | steamgui | | ✔ | pending wallbash integration
+extra | steamgui | | | pending wallbash integration
 
 <br>
