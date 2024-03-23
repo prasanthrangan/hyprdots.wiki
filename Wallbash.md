@@ -107,7 +107,7 @@ Wallbash extracts <kbd>4</kbd> primary/dominant colors from the input image, <kb
 Here are the wallbash variables that can be used in your application config file.
 
 > [!IMPORTANT]
-> To use colors in rgba format, the transparency layer/alpha value is required. for example if you want to use primary color 1 at 50% transparency then `wallbash_pry1_rgba(0.5)` will reformat the color as `rgba(red, green, blue, 0.5)`.
+> To use colors in rgba format, the transparency layer/alpha value is required. for example if you want to use primary color 1 at 50% transparency then `wallbash_pry1_rgba(0.5)` will reformat the color as `rgba(red,green,blue,0.5)`.
 
 <table>
   <tr><td>color group <kbd>1</kdb></td><tr><td><table>
