@@ -111,56 +111,56 @@ Here are the wallbash variables that can be used in your application config file
 
 <table>
   <tr><td>color group <kbd>1</kdb></td><tr><td><table>
-    <tr><td><code>&lt;wallbash_pry1&gt;</code></td><td><code>&lt;wallbash_pry1_rgba(${alphaValue})&gt;</code></td><td>primary color 1</td></tr>
-    <tr><td><code>&lt;wallbash_txt1&gt;</code></td><td><code>&lt;wallbash_txt1_rgba(${alphaValue})&gt;</code></td><td>text color 1</td></tr>
-    <tr><td><code>&lt;wallbash_1xa1&gt;</code></td><td><code>&lt;wallbash_1xa1_rgba(${alphaValue})&gt;</code></td><td>accent color 1</td></tr>
-    <tr><td><code>&lt;wallbash_1xa2&gt;</code></td><td><code>&lt;wallbash_1xa2_rgba(${alphaValue})&gt;</code></td><td>accent color 2</td></tr>
-    <tr><td><code>&lt;wallbash_1xa3&gt;</code></td><td><code>&lt;wallbash_1xa3_rgba(${alphaValue})&gt;</code></td><td>accent color 3</td></tr>
-    <tr><td><code>&lt;wallbash_1xa4&gt;</code></td><td><code>&lt;wallbash_1xa4_rgba(${alphaValue})&gt;</code></td><td>accent color 4</td></tr>
-    <tr><td><code>&lt;wallbash_1xa5&gt;</code></td><td><code>&lt;wallbash_1xa5_rgba(${alphaValue})&gt;</code></td><td>accent color 5</td></tr>
-    <tr><td><code>&lt;wallbash_1xa6&gt;</code></td><td><code>&lt;wallbash_1xa6_rgba(${alphaValue})&gt;</code></td><td>accent color 6</td></tr>
-    <tr><td><code>&lt;wallbash_1xa7&gt;</code></td><td><code>&lt;wallbash_1xa7_rgba(${alphaValue})&gt;</code></td><td>accent color 7</td></tr>
-    <tr><td><code>&lt;wallbash_1xa8&gt;</code></td><td><code>&lt;wallbash_1xa8_rgba(${alphaValue})&gt;</code></td><td>accent color 8</td></tr>
-    <tr><td><code>&lt;wallbash_1xa9&gt;</code></td><td><code>&lt;wallbash_1xa9_rgba(${alphaValue})&gt;</code></td><td>accent color 9</td></tr>
+    <tr><td><code>&lt;wallbash_pry1&gt;</code></td><td><code>&lt;wallbash_pry1_rgba(1)&gt;</code></td><td>primary color 1</td></tr>
+    <tr><td><code>&lt;wallbash_txt1&gt;</code></td><td><code>&lt;wallbash_txt1_rgba(1)&gt;</code></td><td>text color 1</td></tr>
+    <tr><td><code>&lt;wallbash_1xa1&gt;</code></td><td><code>&lt;wallbash_1xa1_rgba(1)&gt;</code></td><td>accent color 1</td></tr>
+    <tr><td><code>&lt;wallbash_1xa2&gt;</code></td><td><code>&lt;wallbash_1xa2_rgba(1)&gt;</code></td><td>accent color 2</td></tr>
+    <tr><td><code>&lt;wallbash_1xa3&gt;</code></td><td><code>&lt;wallbash_1xa3_rgba(1)&gt;</code></td><td>accent color 3</td></tr>
+    <tr><td><code>&lt;wallbash_1xa4&gt;</code></td><td><code>&lt;wallbash_1xa4_rgba(1)&gt;</code></td><td>accent color 4</td></tr>
+    <tr><td><code>&lt;wallbash_1xa5&gt;</code></td><td><code>&lt;wallbash_1xa5_rgba(1)&gt;</code></td><td>accent color 5</td></tr>
+    <tr><td><code>&lt;wallbash_1xa6&gt;</code></td><td><code>&lt;wallbash_1xa6_rgba(1)&gt;</code></td><td>accent color 6</td></tr>
+    <tr><td><code>&lt;wallbash_1xa7&gt;</code></td><td><code>&lt;wallbash_1xa7_rgba(1)&gt;</code></td><td>accent color 7</td></tr>
+    <tr><td><code>&lt;wallbash_1xa8&gt;</code></td><td><code>&lt;wallbash_1xa8_rgba(1)&gt;</code></td><td>accent color 8</td></tr>
+    <tr><td><code>&lt;wallbash_1xa9&gt;</code></td><td><code>&lt;wallbash_1xa9_rgba(1)&gt;</code></td><td>accent color 9</td></tr>
   </td></tr></table>
   <tr><td>color group <kbd>2</kdb></td><tr><td><table>
-    <tr><td><code>&lt;wallbash_pry2&gt;</code></td><td><code>&lt;wallbash_pry2_rgba(${alphaValue})&gt;</code></td><td>primary color 2</td></tr>
-    <tr><td><code>&lt;wallbash_txt2&gt;</code></td><td><code>&lt;wallbash_txt2_rgba(${alphaValue})&gt;</code></td><td>text color 2</td></tr>
-    <tr><td><code>&lt;wallbash_2xa1&gt;</code></td><td><code>&lt;wallbash_2xa1_rgba(${alphaValue})&gt;</code></td><td>accent color 1</td></tr>
-    <tr><td><code>&lt;wallbash_2xa2&gt;</code></td><td><code>&lt;wallbash_2xa2_rgba(${alphaValue})&gt;</code></td><td>accent color 2</td></tr>
-    <tr><td><code>&lt;wallbash_2xa3&gt;</code></td><td><code>&lt;wallbash_2xa3_rgba(${alphaValue})&gt;</code></td><td>accent color 3</td></tr>
-    <tr><td><code>&lt;wallbash_2xa4&gt;</code></td><td><code>&lt;wallbash_2xa4_rgba(${alphaValue})&gt;</code></td><td>accent color 4</td></tr>
-    <tr><td><code>&lt;wallbash_2xa5&gt;</code></td><td><code>&lt;wallbash_2xa5_rgba(${alphaValue})&gt;</code></td><td>accent color 5</td></tr>
-    <tr><td><code>&lt;wallbash_2xa6&gt;</code></td><td><code>&lt;wallbash_2xa6_rgba(${alphaValue})&gt;</code></td><td>accent color 6</td></tr>
-    <tr><td><code>&lt;wallbash_2xa7&gt;</code></td><td><code>&lt;wallbash_2xa7_rgba(${alphaValue})&gt;</code></td><td>accent color 7</td></tr>
-    <tr><td><code>&lt;wallbash_2xa8&gt;</code></td><td><code>&lt;wallbash_2xa8_rgba(${alphaValue})&gt;</code></td><td>accent color 8</td></tr>
-    <tr><td><code>&lt;wallbash_2xa9&gt;</code></td><td><code>&lt;wallbash_2xa9_rgba(${alphaValue})&gt;</code></td><td>accent color 9</td></tr>
+    <tr><td><code>&lt;wallbash_pry2&gt;</code></td><td><code>&lt;wallbash_pry2_rgba(1)&gt;</code></td><td>primary color 2</td></tr>
+    <tr><td><code>&lt;wallbash_txt2&gt;</code></td><td><code>&lt;wallbash_txt2_rgba(1)&gt;</code></td><td>text color 2</td></tr>
+    <tr><td><code>&lt;wallbash_2xa1&gt;</code></td><td><code>&lt;wallbash_2xa1_rgba(1)&gt;</code></td><td>accent color 1</td></tr>
+    <tr><td><code>&lt;wallbash_2xa2&gt;</code></td><td><code>&lt;wallbash_2xa2_rgba(1)&gt;</code></td><td>accent color 2</td></tr>
+    <tr><td><code>&lt;wallbash_2xa3&gt;</code></td><td><code>&lt;wallbash_2xa3_rgba(1)&gt;</code></td><td>accent color 3</td></tr>
+    <tr><td><code>&lt;wallbash_2xa4&gt;</code></td><td><code>&lt;wallbash_2xa4_rgba(1)&gt;</code></td><td>accent color 4</td></tr>
+    <tr><td><code>&lt;wallbash_2xa5&gt;</code></td><td><code>&lt;wallbash_2xa5_rgba(1)&gt;</code></td><td>accent color 5</td></tr>
+    <tr><td><code>&lt;wallbash_2xa6&gt;</code></td><td><code>&lt;wallbash_2xa6_rgba(1)&gt;</code></td><td>accent color 6</td></tr>
+    <tr><td><code>&lt;wallbash_2xa7&gt;</code></td><td><code>&lt;wallbash_2xa7_rgba(1)&gt;</code></td><td>accent color 7</td></tr>
+    <tr><td><code>&lt;wallbash_2xa8&gt;</code></td><td><code>&lt;wallbash_2xa8_rgba(1)&gt;</code></td><td>accent color 8</td></tr>
+    <tr><td><code>&lt;wallbash_2xa9&gt;</code></td><td><code>&lt;wallbash_2xa9_rgba(1)&gt;</code></td><td>accent color 9</td></tr>
   </td></tr></table>
   <tr><td>color group <kbd>3</kdb></td><tr><td><table>
-    <tr><td><code>&lt;wallbash_pry3&gt;</code></td><td><code>&lt;wallbash_pry3_rgba(${alphaValue})&gt;</code></td><td>primary color 3</td></tr>
-    <tr><td><code>&lt;wallbash_txt3&gt;</code></td><td><code>&lt;wallbash_txt3_rgba(${alphaValue})&gt;</code></td><td>text color 3</td></tr>
-    <tr><td><code>&lt;wallbash_3xa1&gt;</code></td><td><code>&lt;wallbash_3xa1_rgba(${alphaValue})&gt;</code></td><td>accent color 1</td></tr>
-    <tr><td><code>&lt;wallbash_3xa2&gt;</code></td><td><code>&lt;wallbash_3xa2_rgba(${alphaValue})&gt;</code></td><td>accent color 2</td></tr>
-    <tr><td><code>&lt;wallbash_3xa3&gt;</code></td><td><code>&lt;wallbash_3xa3_rgba(${alphaValue})&gt;</code></td><td>accent color 3</td></tr>
-    <tr><td><code>&lt;wallbash_3xa4&gt;</code></td><td><code>&lt;wallbash_3xa4_rgba(${alphaValue})&gt;</code></td><td>accent color 4</td></tr>
-    <tr><td><code>&lt;wallbash_3xa5&gt;</code></td><td><code>&lt;wallbash_3xa5_rgba(${alphaValue})&gt;</code></td><td>accent color 5</td></tr>
-    <tr><td><code>&lt;wallbash_3xa6&gt;</code></td><td><code>&lt;wallbash_3xa6_rgba(${alphaValue})&gt;</code></td><td>accent color 6</td></tr>
-    <tr><td><code>&lt;wallbash_3xa7&gt;</code></td><td><code>&lt;wallbash_3xa7_rgba(${alphaValue})&gt;</code></td><td>accent color 7</td></tr>
-    <tr><td><code>&lt;wallbash_3xa8&gt;</code></td><td><code>&lt;wallbash_3xa8_rgba(${alphaValue})&gt;</code></td><td>accent color 8</td></tr>
-    <tr><td><code>&lt;wallbash_3xa9&gt;</code></td><td><code>&lt;wallbash_3xa9_rgba(${alphaValue})&gt;</code></td><td>accent color 9</td></tr>
+    <tr><td><code>&lt;wallbash_pry3&gt;</code></td><td><code>&lt;wallbash_pry3_rgba(1)&gt;</code></td><td>primary color 3</td></tr>
+    <tr><td><code>&lt;wallbash_txt3&gt;</code></td><td><code>&lt;wallbash_txt3_rgba(1)&gt;</code></td><td>text color 3</td></tr>
+    <tr><td><code>&lt;wallbash_3xa1&gt;</code></td><td><code>&lt;wallbash_3xa1_rgba(1)&gt;</code></td><td>accent color 1</td></tr>
+    <tr><td><code>&lt;wallbash_3xa2&gt;</code></td><td><code>&lt;wallbash_3xa2_rgba(1)&gt;</code></td><td>accent color 2</td></tr>
+    <tr><td><code>&lt;wallbash_3xa3&gt;</code></td><td><code>&lt;wallbash_3xa3_rgba(1)&gt;</code></td><td>accent color 3</td></tr>
+    <tr><td><code>&lt;wallbash_3xa4&gt;</code></td><td><code>&lt;wallbash_3xa4_rgba(1)&gt;</code></td><td>accent color 4</td></tr>
+    <tr><td><code>&lt;wallbash_3xa5&gt;</code></td><td><code>&lt;wallbash_3xa5_rgba(1)&gt;</code></td><td>accent color 5</td></tr>
+    <tr><td><code>&lt;wallbash_3xa6&gt;</code></td><td><code>&lt;wallbash_3xa6_rgba(1)&gt;</code></td><td>accent color 6</td></tr>
+    <tr><td><code>&lt;wallbash_3xa7&gt;</code></td><td><code>&lt;wallbash_3xa7_rgba(1)&gt;</code></td><td>accent color 7</td></tr>
+    <tr><td><code>&lt;wallbash_3xa8&gt;</code></td><td><code>&lt;wallbash_3xa8_rgba(1)&gt;</code></td><td>accent color 8</td></tr>
+    <tr><td><code>&lt;wallbash_3xa9&gt;</code></td><td><code>&lt;wallbash_3xa9_rgba(1)&gt;</code></td><td>accent color 9</td></tr>
   </td></tr></table>
     <tr><td>color group <kbd>4</kdb></td><tr><td><table>
-    <tr><td><code>&lt;wallbash_pry4&gt;</code></td><td><code>&lt;wallbash_pry4_rgba(${alphaValue})&gt;</code></td><td>primary color 4</td></tr>
-    <tr><td><code>&lt;wallbash_txt4&gt;</code></td><td><code>&lt;wallbash_txt4_rgba(${alphaValue})&gt;</code></td><td>text color 4</td></tr>
-    <tr><td><code>&lt;wallbash_4xa1&gt;</code></td><td><code>&lt;wallbash_4xa1_rgba(${alphaValue})&gt;</code></td><td>accent color 1</td></tr>
-    <tr><td><code>&lt;wallbash_4xa2&gt;</code></td><td><code>&lt;wallbash_4xa2_rgba(${alphaValue})&gt;</code></td><td>accent color 2</td></tr>
-    <tr><td><code>&lt;wallbash_4xa3&gt;</code></td><td><code>&lt;wallbash_4xa3_rgba(${alphaValue})&gt;</code></td><td>accent color 3</td></tr>
-    <tr><td><code>&lt;wallbash_4xa4&gt;</code></td><td><code>&lt;wallbash_4xa4_rgba(${alphaValue})&gt;</code></td><td>accent color 4</td></tr>
-    <tr><td><code>&lt;wallbash_4xa5&gt;</code></td><td><code>&lt;wallbash_4xa5_rgba(${alphaValue})&gt;</code></td><td>accent color 5</td></tr>
-    <tr><td><code>&lt;wallbash_4xa6&gt;</code></td><td><code>&lt;wallbash_4xa6_rgba(${alphaValue})&gt;</code></td><td>accent color 6</td></tr>
-    <tr><td><code>&lt;wallbash_4xa7&gt;</code></td><td><code>&lt;wallbash_4xa7_rgba(${alphaValue})&gt;</code></td><td>accent color 7</td></tr>
-    <tr><td><code>&lt;wallbash_4xa8&gt;</code></td><td><code>&lt;wallbash_4xa8_rgba(${alphaValue})&gt;</code></td><td>accent color 8</td></tr>
-    <tr><td><code>&lt;wallbash_4xa9&gt;</code></td><td><code>&lt;wallbash_4xa9_rgba(${alphaValue})&gt;</code></td><td>accent color 9</td></tr>
+    <tr><td><code>&lt;wallbash_pry4&gt;</code></td><td><code>&lt;wallbash_pry4_rgba(1)&gt;</code></td><td>primary color 4</td></tr>
+    <tr><td><code>&lt;wallbash_txt4&gt;</code></td><td><code>&lt;wallbash_txt4_rgba(1)&gt;</code></td><td>text color 4</td></tr>
+    <tr><td><code>&lt;wallbash_4xa1&gt;</code></td><td><code>&lt;wallbash_4xa1_rgba(1)&gt;</code></td><td>accent color 1</td></tr>
+    <tr><td><code>&lt;wallbash_4xa2&gt;</code></td><td><code>&lt;wallbash_4xa2_rgba(1)&gt;</code></td><td>accent color 2</td></tr>
+    <tr><td><code>&lt;wallbash_4xa3&gt;</code></td><td><code>&lt;wallbash_4xa3_rgba(1)&gt;</code></td><td>accent color 3</td></tr>
+    <tr><td><code>&lt;wallbash_4xa4&gt;</code></td><td><code>&lt;wallbash_4xa4_rgba(1)&gt;</code></td><td>accent color 4</td></tr>
+    <tr><td><code>&lt;wallbash_4xa5&gt;</code></td><td><code>&lt;wallbash_4xa5_rgba(1)&gt;</code></td><td>accent color 5</td></tr>
+    <tr><td><code>&lt;wallbash_4xa6&gt;</code></td><td><code>&lt;wallbash_4xa6_rgba(1)&gt;</code></td><td>accent color 6</td></tr>
+    <tr><td><code>&lt;wallbash_4xa7&gt;</code></td><td><code>&lt;wallbash_4xa7_rgba(1)&gt;</code></td><td>accent color 7</td></tr>
+    <tr><td><code>&lt;wallbash_4xa8&gt;</code></td><td><code>&lt;wallbash_4xa8_rgba(1)&gt;</code></td><td>accent color 8</td></tr>
+    <tr><td><code>&lt;wallbash_4xa9&gt;</code></td><td><code>&lt;wallbash_4xa9_rgba(1)&gt;</code></td><td>accent color 9</td></tr>
   </td></tr></table></table>
 
 <br>
