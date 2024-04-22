@@ -1,11 +1,11 @@
 <p align="center"><br><br>
-  <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_logo.png">
+  <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyde.png">
 </p><br>
 
 
 ## Frequently Asked Questions 
 
-**Hyprdots related questions, Hyprland related questions should be referenced to [Hyprland Wiki](https://wiki.hyprland.org/)**
+**HyDE related questions, Hyprland related questions should be referenced to [Hyprland Wiki](https://wiki.hyprland.org/)**
 
 
 ***
@@ -42,9 +42,8 @@ You can set your Hyprland preferences in `~/.config/hypr/userprefs.conf`. These 
 **How do I update my dotfiles to the latest?**
 
 ```
-cd ~ && cd Hyprdots 
+cd ~/HyDE/Scripts
 git pull
-cd Scripts
 ./install.sh -r
 ```
 
@@ -57,20 +56,6 @@ cd Scripts
 You can set the monitor resolution and refresh rate in `~/.config/hypr/monitors.conf` 
 
 `monitor = DP-1,2560x1440@144,0x0, 1` >> The @ set's the refresh rate 
-
-
-***
-
-
-**How can I remove the anime girl on Hyprland Startup?**
-
-You need to edit the hyprland.conf in `~/.config/hypr/hyprland.conf` and add the following lines:
-
-```
-misc {
-  disable_hyprland_logo = true
-}
-```
 
 
 ***
@@ -117,26 +102,11 @@ Then use the keyboard bind `Super + K`
 ***
 
 
-**How do I fix the GPU info on the waybar?**
-
-Submit and issue with details to @T-Crypt after trying the following:
-```
-1. Make sure `jq` is installed 
-2. AMD GPU - Check the support for your GPU by running `python3 ~./config/hypr/scripts/amdgpu.py`
-3. Nivida GPU - Run command `nvidia-smi` in terminal and verify the output is correct / driver is not corrupt
-4. Manually run the script `~/.config/hypr/scripts/gpuinfo.sh` and verify the output 
-5. If you are still having issues, submit an issue with detailed information on what has been done!
-```
-
-
-***
-
-
 **How do I get my wallpapers to load in Themeselect or WallpaperSwitch?**
 
-If your wallpapers are not loading run the script `create_cache.sh` in the Hyprdots repository that was cloned.
+If your wallpapers are not loading run the script `create_cache.sh` in the HyDE repository that was cloned.
 
-`$HOME/Hyprdots/Scripts/create_cache.sh`
+`~/HyDE/Scripts/create_cache.sh`
 
 
 ***
@@ -219,28 +189,11 @@ This repo is not a Linux tutorial, so here is the [wiki on how to deal with .des
 Please navigate to the Hyprland wiki for the explanation. 
 #### [XWayland](https://wiki.hyprland.org/Configuring/XWayland/) 
 
-### Note that if the application does not support Wayland, Hyprdots, Hyprland and Wayland itself don't have powers to magically fixed the issue! Do not report this as an issue, try to open questions on the [Discussion panel](https://github.com/prasanthrangan/hyprdots/discussions) for help.
-
-
-
- 
-<br><br>
+### Note that if the application does not support Wayland, HyDE, Hyprland and Wayland itself don't have powers to magically fixed the issue! Do not report this as an issue, try to open questions on the [Discussion panel](https://github.com/prasanthrangan/hyprdots/discussions) for help.
 
 ## Known Issues
 
-<br>
-
-Few scaling issues with rofi configs, as they are created based on my ultrawide (21:9) display.
-
-<br>
-
-Random lockscreen crash, refer https://github.com/swaywm/sway/issues/7046
-
-<br>
-
-Waybar launching rofi breaks mouse input (added `sleep 0.1` as workaround), refer https://github.com/Alexays/Waybar/issues/1850
-
-<br>
-
-Flatpak QT apps does not follow system theme
-
+- Few scaling issues with rofi configs, as they are created based on my ultrawide (21:9) display.
+- Random lockscreen crash, refer https://github.com/swaywm/sway/issues/7046
+- Waybar launching rofi breaks mouse input (added `sleep 0.1` as workaround), refer https://github.com/Alexays/Waybar/issues/1850
+- Flatpak QT apps do not follow system theme
