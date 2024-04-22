@@ -1,5 +1,5 @@
 <p align="center"><br><br>
-  <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_logo.png">
+  <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyde.png">
 </p><br>
 
 
@@ -8,8 +8,8 @@
 Clone the repo and change the directory to the script path. Then make sure the user has [w]rite and e[x]ecute permission to the clone directory
 ```
 pacman -Sy git
-git clone --depth 1 https://github.com/prasanthrangan/hyprdots ~/Hyprdots
-cd ~/Hyprdots/Scripts
+git clone --depth 1 https://github.com/prasanthrangan/hyprdots ~/HyDE
+cd ~/HyDE/Scripts
 ```
 
 <br>
@@ -144,7 +144,7 @@ Now the install script can be executed in different modes,
 
 <table><tr><td>
     <code></code></td><td><table>
-    <tr><td>hyprdots-ctl</td><td>cli tool to manage hyprdots</td></tr>
+    <tr><td>hyde-cli</td><td>cli tool to manage HyDE</td></tr>
 </table></td></tr></table>
 
 <br><br>
@@ -272,4 +272,3 @@ The install script has sections : &ensp;[<kbd>1</kbd>](#-Section-1)&ensp;[<kbd>2
 ```
 
 - enable and start system services based on [system_ctl](https://github.com/prasanthrangan/hyprdots/blob/main/Scripts/system_ctl.lst) list
-
