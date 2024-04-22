@@ -1,4 +1,4 @@
-<br><div align = center><img src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_banner.png"></div><br><br>
+<br><div align = center><img src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyde_banner.png"></div><br>
 
 ## Features
 
@@ -11,7 +11,7 @@
 - Dynamic Application Launcher *
 - Dynamic waybar modes
 - Dynamic logout menu
-#### Hyprdots-Ctl
-- Cli tool to manage hyprdots by [kRHYME7](https://github.com/kRHYME7/Hyprdots-ctl)
+#### Hyde-cli
+- Cli tool to manage HyDE by [kRHYME7](https://github.com/kRHYME7/Hyprdots-ctl)
 
 <br><br><div align = right><sub>* partially implemented<br>** to be implemented<sub/><div/>
