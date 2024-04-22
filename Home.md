@@ -1,4 +1,6 @@
-<br><div align = center><img src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyde_banner.png"></div><br>
+<p align="center"><br><br>
+  <img src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyde_banner.png">
+</p><br>
 
 ## Features
 
