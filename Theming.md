@@ -2,7 +2,7 @@
   <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyde.png">
 </p><br>
 
-
+# This Wiki is outdated.
 ## Theme Structure
 
 To create/add new theme (for ex. `Synth-Wave`), here are the files required to theme the base [applications](#theming-applications)   
